@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h3>Sort Student Scores (Ascending)</h3>
+
+  <p id="scores"></p>
+  <p id="ordered"></p>
+
+  <script>
+    const scores = [320, 230, 480, 120];
+
+    document.getElementById('scores').textContent =
+      'Scores of Students : ' + scores.join(',');
+
+    const ordered = [...scores].sort((a, b) => a - b);
+
+    document.getElementById('ordered').textContent =
+      'Ordered Scores of Students : ' + ordered.join(',');
+  </script>
+</body>
+</html>
